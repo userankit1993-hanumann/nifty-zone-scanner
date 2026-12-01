@@ -1,6 +1,19 @@
 {
     "Daily": {
-        "DZ": [],
+        "DZ": [
+            {
+                "zone_type": "Demand Zone",
+                "pattern": "RBR",
+                "proximal": 972.25,
+                "distal": 953.15,
+                "dist_pct": 0.35,
+                "bases": 1,
+                "freshness": "FRESH",
+                "gap_adjusted": false,
+                "cmp": 975.65,
+                "symbol": "NIFTY REALTY"
+            }
+        ],
         "SZ": []
     },
     "Weekly": {
