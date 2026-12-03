@@ -4,7 +4,20 @@
         "SZ": []
     },
     "Weekly": {
-        "DZ": [],
+        "DZ": [
+            {
+                "zone_type": "Demand Zone",
+                "pattern": "DBR",
+                "proximal": 32117.65,
+                "distal": 30500.75,
+                "dist_pct": 0.56,
+                "bases": 1,
+                "freshness": "FRESH",
+                "gap_adjusted": false,
+                "cmp": 32296.95,
+                "symbol": "NIFTY IT"
+            }
+        ],
         "SZ": []
     },
     "Monthly": {
