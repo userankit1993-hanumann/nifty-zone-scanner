@@ -211,10 +211,10 @@
             },
             {
                 "type": "DEMAND",
-                "pattern": "RBR",
-                "proximal": 2027.6,
-                "distal": 1988.5,
-                "dist_pct": 0.36,
+                "pattern": "DBR",
+                "proximal": 1947.0,
+                "distal": 1916.5,
+                "dist_pct": 4.52,
                 "bases": 1,
                 "score": 6,
                 "has_gap": false,
@@ -260,6 +260,19 @@
                 "cmp": 2720.0,
                 "status": "FRESH",
                 "symbol": "AZAD"
+            },
+            {
+                "type": "DEMAND",
+                "pattern": "RBR",
+                "proximal": 2390.1,
+                "distal": 2330.3,
+                "dist_pct": 0.85,
+                "bases": 3,
+                "score": 6,
+                "has_gap": false,
+                "cmp": 2410.4,
+                "status": "FRESH",
+                "symbol": "BEML"
             },
             {
                 "type": "DEMAND",
@@ -383,11 +396,11 @@
                 "pattern": "RBR",
                 "proximal": 310.0,
                 "distal": 305.03,
-                "dist_pct": 1.85,
+                "dist_pct": 1.68,
                 "bases": 3,
                 "score": 6,
                 "has_gap": false,
-                "cmp": 315.74,
+                "cmp": 315.22,
                 "status": "FRESH",
                 "symbol": "BIRET"
             },
@@ -563,15 +576,15 @@
             {
                 "type": "DEMAND",
                 "pattern": "RBR",
-                "proximal": 8229.0,
-                "distal": 8110.0,
-                "dist_pct": 0.28,
+                "proximal": 424.08,
+                "distal": 419.6,
+                "dist_pct": 0.61,
                 "bases": 1,
                 "score": 6,
                 "has_gap": false,
-                "cmp": 8252.0,
+                "cmp": 426.67,
                 "status": "FRESH",
-                "symbol": "EICHERMOT"
+                "symbol": "EMBASSY"
             },
             {
                 "type": "DEMAND",
@@ -641,9 +654,9 @@
             {
                 "type": "DEMAND",
                 "pattern": "RBR",
-                "proximal": 199.7,
-                "distal": 198.5,
-                "dist_pct": 0.84,
+                "proximal": 196.75,
+                "distal": 191.87,
+                "dist_pct": 2.35,
                 "bases": 1,
                 "score": 6,
                 "has_gap": false,
@@ -679,10 +692,10 @@
             },
             {
                 "type": "DEMAND",
-                "pattern": "RBR",
-                "proximal": 3375.0,
-                "distal": 3346.1,
-                "dist_pct": -0.2,
+                "pattern": "DBR",
+                "proximal": 3260.0,
+                "distal": 3208.7,
+                "dist_pct": 3.33,
                 "bases": 1,
                 "score": 6,
                 "has_gap": false,
@@ -871,6 +884,19 @@
                 "cmp": 2220.0,
                 "status": "FRESH",
                 "symbol": "HINDUNILVR"
+            },
+            {
+                "type": "DEMAND",
+                "pattern": "RBR",
+                "proximal": 528.95,
+                "distal": 513.25,
+                "dist_pct": 2.28,
+                "bases": 3,
+                "score": 6,
+                "has_gap": false,
+                "cmp": 541.0,
+                "status": "FRESH",
+                "symbol": "HINDZINC"
             },
             {
                 "type": "DEMAND",
@@ -1108,6 +1134,19 @@
             },
             {
                 "type": "DEMAND",
+                "pattern": "DBR",
+                "proximal": 3716.6,
+                "distal": 3626.0,
+                "dist_pct": 0.93,
+                "bases": 1,
+                "score": 6,
+                "has_gap": false,
+                "cmp": 3751.0,
+                "status": "FRESH",
+                "symbol": "KEI"
+            },
+            {
+                "type": "DEMAND",
                 "pattern": "RBR",
                 "proximal": 555.75,
                 "distal": 532.0,
@@ -1186,19 +1225,6 @@
             },
             {
                 "type": "DEMAND",
-                "pattern": "RBR",
-                "proximal": 408.4,
-                "distal": 401.25,
-                "dist_pct": 2.0,
-                "bases": 2,
-                "score": 6,
-                "has_gap": false,
-                "cmp": 416.55,
-                "status": "FRESH",
-                "symbol": "LTFOODS"
-            },
-            {
-                "type": "DEMAND",
                 "pattern": "DBR",
                 "proximal": 3944.4,
                 "distal": 3923.8,
@@ -1265,12 +1291,12 @@
             {
                 "type": "DEMAND",
                 "pattern": "RBR",
-                "proximal": 3383.1,
-                "distal": 3348.0,
-                "dist_pct": 0.68,
+                "proximal": 3290.6,
+                "distal": 3239.6,
+                "dist_pct": 3.51,
                 "bases": 1,
-                "score": 6,
-                "has_gap": false,
+                "score": 7,
+                "has_gap": true,
                 "cmp": 3406.0,
                 "status": "FRESH",
                 "symbol": "M&M"
@@ -1313,19 +1339,6 @@
                 "cmp": 1064.0,
                 "status": "FRESH",
                 "symbol": "MAXHEALTH"
-            },
-            {
-                "type": "DEMAND",
-                "pattern": "DBR",
-                "proximal": 264.8,
-                "distal": 255.75,
-                "dist_pct": -0.02,
-                "bases": 1,
-                "score": 6,
-                "has_gap": false,
-                "cmp": 264.75,
-                "status": "FRESH",
-                "symbol": "MEESHO"
             },
             {
                 "type": "DEMAND",
@@ -1378,6 +1391,19 @@
                 "cmp": 2459.0,
                 "status": "FRESH",
                 "symbol": "MPHASIS"
+            },
+            {
+                "type": "DEMAND",
+                "pattern": "DBR",
+                "proximal": 2548.4,
+                "distal": 2506.9,
+                "dist_pct": 0.74,
+                "bases": 1,
+                "score": 6,
+                "has_gap": false,
+                "cmp": 2567.3,
+                "status": "FRESH",
+                "symbol": "MUTHOOTFIN"
             },
             {
                 "type": "DEMAND",
@@ -1486,19 +1512,6 @@
             {
                 "type": "DEMAND",
                 "pattern": "DBR",
-                "proximal": 993.0,
-                "distal": 980.0,
-                "dist_pct": 0.81,
-                "bases": 4,
-                "score": 5,
-                "has_gap": false,
-                "cmp": 1001.05,
-                "status": "FRESH",
-                "symbol": "OLECTRA"
-            },
-            {
-                "type": "DEMAND",
-                "pattern": "DBR",
                 "proximal": 1650.0,
                 "distal": 1629.0,
                 "dist_pct": 3.26,
@@ -1534,6 +1547,19 @@
                 "cmp": 547.4,
                 "status": "FRESH",
                 "symbol": "PGEL"
+            },
+            {
+                "type": "DEMAND",
+                "pattern": "DBR",
+                "proximal": 1576.0,
+                "distal": 1568.4,
+                "dist_pct": 0.95,
+                "bases": 1,
+                "score": 6,
+                "has_gap": false,
+                "cmp": 1591.0,
+                "status": "FRESH",
+                "symbol": "PIIND"
             },
             {
                 "type": "DEMAND",
@@ -1681,6 +1707,19 @@
             {
                 "type": "DEMAND",
                 "pattern": "DBR",
+                "proximal": 242.0,
+                "distal": 236.24,
+                "dist_pct": 0.39,
+                "bases": 3,
+                "score": 6,
+                "has_gap": false,
+                "cmp": 242.95,
+                "status": "FRESH",
+                "symbol": "RAILTEL"
+            },
+            {
+                "type": "DEMAND",
+                "pattern": "DBR",
                 "proximal": 1272.2,
                 "distal": 1238.6,
                 "dist_pct": 4.73,
@@ -1807,6 +1846,19 @@
                 "cmp": 1294.1,
                 "status": "FRESH",
                 "symbol": "SOBHA"
+            },
+            {
+                "type": "DEMAND",
+                "pattern": "DBR",
+                "proximal": 20040.0,
+                "distal": 19750.0,
+                "dist_pct": 0.32,
+                "bases": 1,
+                "score": 6,
+                "has_gap": false,
+                "cmp": 20105.0,
+                "status": "FRESH",
+                "symbol": "SOLARINDS"
             },
             {
                 "type": "DEMAND",
@@ -1967,19 +2019,6 @@
             {
                 "type": "DEMAND",
                 "pattern": "DBR",
-                "proximal": 24.23,
-                "distal": 23.62,
-                "dist_pct": 1.32,
-                "bases": 4,
-                "score": 5,
-                "has_gap": false,
-                "cmp": 24.55,
-                "status": "FRESH",
-                "symbol": "UCOBANK"
-            },
-            {
-                "type": "DEMAND",
-                "pattern": "DBR",
                 "proximal": 1380.0,
                 "distal": 1355.0,
                 "dist_pct": 2.32,
@@ -2028,6 +2067,19 @@
                 "cmp": 537.4,
                 "status": "FRESH",
                 "symbol": "VTL"
+            },
+            {
+                "type": "DEMAND",
+                "pattern": "DBR",
+                "proximal": 235.0,
+                "distal": 230.8,
+                "dist_pct": 0.97,
+                "bases": 1,
+                "score": 6,
+                "has_gap": false,
+                "cmp": 237.27,
+                "status": "FRESH",
+                "symbol": "VEDL"
             },
             {
                 "type": "DEMAND",
@@ -3349,9 +3401,9 @@
             {
                 "type": "DEMAND",
                 "pattern": "DBR",
-                "proximal": 154.2,
-                "distal": 149.76,
-                "dist_pct": 7.62,
+                "proximal": 164.06,
+                "distal": 159.84,
+                "dist_pct": 1.15,
                 "bases": 1,
                 "score": 6,
                 "has_gap": false,
@@ -3752,19 +3804,6 @@
             {
                 "type": "DEMAND",
                 "pattern": "RBR",
-                "proximal": 1580.0,
-                "distal": 1532.2,
-                "dist_pct": 0.1,
-                "bases": 1,
-                "score": 6,
-                "has_gap": false,
-                "cmp": 1581.6,
-                "status": "FRESH",
-                "symbol": "VIJAYA"
-            },
-            {
-                "type": "DEMAND",
-                "pattern": "RBR",
                 "proximal": 2244.4,
                 "distal": 2051.0,
                 "dist_pct": 5.88,
@@ -4096,11 +4135,11 @@
                 "pattern": "RBR",
                 "proximal": 397.6,
                 "distal": 374.05,
-                "dist_pct": 8.34,
+                "dist_pct": 7.31,
                 "bases": 4,
                 "score": 5,
                 "has_gap": false,
-                "cmp": 430.75,
+                "cmp": 426.67,
                 "status": "FRESH",
                 "symbol": "EMBASSY"
             },
@@ -4659,11 +4698,11 @@
                 "pattern": "RBR",
                 "proximal": 289.63,
                 "distal": 270.87,
-                "dist_pct": 9.01,
+                "dist_pct": 8.84,
                 "bases": 2,
                 "score": 6,
                 "has_gap": false,
-                "cmp": 315.74,
+                "cmp": 315.22,
                 "status": "FRESH",
                 "symbol": "BIRET"
             },
@@ -4767,11 +4806,11 @@
                 "pattern": "RBR",
                 "proximal": 389.5,
                 "distal": 323.3,
-                "dist_pct": 10.59,
+                "dist_pct": 9.54,
                 "bases": 3,
                 "score": 6,
                 "has_gap": false,
-                "cmp": 430.75,
+                "cmp": 426.67,
                 "status": "FRESH",
                 "symbol": "EMBASSY"
             },
