@@ -1,20 +1,7 @@
 {
     "Daily": {
         "DZ": [],
-        "SZ": [
-            {
-                "zone_type": "Supply Zone",
-                "pattern": "RBD",
-                "proximal": 25885.15,
-                "distal": 26142.05,
-                "dist_pct": 0.29,
-                "bases": 2,
-                "freshness": "FRESH",
-                "gap_adjusted": false,
-                "cmp": 25810.7,
-                "symbol": "NIFTY 50"
-            }
-        ]
+        "SZ": []
     },
     "Weekly": {
         "DZ": [],
