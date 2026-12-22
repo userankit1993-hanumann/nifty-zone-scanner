@@ -1,24 +1,24 @@
 {
     "Daily": {
         "DZ": [],
+        "SZ": []
+    },
+    "Weekly": {
+        "DZ": [],
         "SZ": [
             {
                 "zone_type": "Supply Zone",
                 "pattern": "RBD",
-                "proximal": 18135.4,
-                "distal": 18207.35,
-                "dist_pct": 0.26,
-                "bases": 1,
+                "proximal": 32923.9,
+                "distal": 35322.0,
+                "dist_pct": 0.55,
+                "bases": 2,
                 "freshness": "FRESH",
                 "gap_adjusted": false,
-                "cmp": 18088.45,
-                "symbol": "NIFTY MIDCAP 100"
+                "cmp": 32741.8,
+                "symbol": "NIFTY IT"
             }
         ]
-    },
-    "Weekly": {
-        "DZ": [],
-        "SZ": []
     },
     "Monthly": {
         "DZ": [],
