@@ -1,51 +1,40 @@
 {
     "Daily": {
         "DZ": [],
-        "SZ": [
-            {
-                "zone_type": "Supply Zone",
-                "pattern": "DBD",
-                "proximal": 63194.75,
-                "distal": 64037.0,
-                "dist_pct": 0.32,
-                "bases": 2,
-                "freshness": "FRESH",
-                "gap_adjusted": false,
-                "cmp": 62990.5,
-                "symbol": "NIFTY BANK"
-            },
-            {
-                "zone_type": "Supply Zone",
-                "pattern": "RBD",
-                "proximal": 48740.45,
-                "distal": 49115.75,
-                "dist_pct": 0.31,
-                "bases": 2,
-                "freshness": "FRESH",
-                "gap_adjusted": false,
-                "cmp": 48589.85,
-                "symbol": "NIFTY FMCG"
-            },
-            {
-                "zone_type": "Supply Zone",
-                "pattern": "DBD",
-                "proximal": 17910.2,
-                "distal": 18094.1,
-                "dist_pct": 0.37,
-                "bases": 4,
-                "freshness": "FRESH",
-                "gap_adjusted": false,
-                "cmp": 17843.8,
-                "symbol": "NIFTY MIDCAP 100"
-            }
-        ]
+        "SZ": []
     },
     "Weekly": {
-        "DZ": [],
+        "DZ": [
+            {
+                "zone_type": "Demand Zone",
+                "pattern": "RBR",
+                "proximal": 25144.3,
+                "distal": 24838.75,
+                "dist_pct": 0.54,
+                "bases": 1,
+                "freshness": "FRESH",
+                "gap_adjusted": false,
+                "cmp": 25280.4,
+                "symbol": "NIFTY 50"
+            }
+        ],
         "SZ": []
     },
     "Monthly": {
-        "DZ": [],
+        "DZ": [
+            {
+                "zone_type": "Demand Zone",
+                "pattern": "RBR",
+                "proximal": 906.85,
+                "distal": 770.95,
+                "dist_pct": 0.98,
+                "bases": 3,
+                "freshness": "FRESH",
+                "gap_adjusted": false,
+                "cmp": 915.75,
+                "symbol": "NIFTY REALTY"
+            }
+        ],
         "SZ": []
     },
     "Quarterly": {
