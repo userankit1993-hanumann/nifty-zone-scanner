@@ -1,53 +1,27 @@
 {
     "Daily": {
         "DZ": [],
-        "SZ": [
-            {
-                "zone_type": "Supply Zone",
-                "pattern": "DBD",
-                "proximal": 9197.5,
-                "distal": 9275.45,
-                "dist_pct": 0.31,
-                "bases": 2,
-                "freshness": "FRESH",
-                "gap_adjusted": false,
-                "cmp": 9168.55,
-                "symbol": "NIFTY INFRA"
-            }
-        ]
+        "SZ": []
     },
     "Weekly": {
+        "DZ": [],
+        "SZ": []
+    },
+    "Monthly": {
         "DZ": [
             {
                 "zone_type": "Demand Zone",
-                "pattern": "RBR",
-                "proximal": 25144.3,
-                "distal": 24838.75,
-                "dist_pct": 0.98,
+                "pattern": "DBR",
+                "proximal": 9311.45,
+                "distal": 8757.8,
+                "dist_pct": 1.0,
                 "bases": 1,
                 "freshness": "FRESH",
                 "gap_adjusted": false,
-                "cmp": 25390.65,
-                "symbol": "NIFTY 50"
-            }
-        ],
-        "SZ": [
-            {
-                "zone_type": "Supply Zone",
-                "pattern": "DBD",
-                "proximal": 9536.1,
-                "distal": 9722.35,
-                "dist_pct": 0.26,
-                "bases": 3,
-                "freshness": "FRESH",
-                "gap_adjusted": false,
-                "cmp": 9511.35,
+                "cmp": 9404.5,
                 "symbol": "NIFTY PSE"
             }
-        ]
-    },
-    "Monthly": {
-        "DZ": [],
+        ],
         "SZ": []
     },
     "Quarterly": {
