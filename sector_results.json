@@ -8,20 +8,7 @@
         "SZ": []
     },
     "Monthly": {
-        "DZ": [
-            {
-                "zone_type": "Demand Zone",
-                "pattern": "DBR",
-                "proximal": 9311.45,
-                "distal": 8757.8,
-                "dist_pct": 1.0,
-                "bases": 1,
-                "freshness": "FRESH",
-                "gap_adjusted": false,
-                "cmp": 9404.5,
-                "symbol": "NIFTY PSE"
-            }
-        ],
+        "DZ": [],
         "SZ": []
     },
     "Quarterly": {
