@@ -5,7 +5,32 @@
     },
     "Weekly": {
         "DZ": [],
-        "SZ": []
+        "SZ": [
+            {
+                "zone_type": "Supply Zone",
+                "pattern": "RBD",
+                "proximal": 28396.55,
+                "distal": 29076.55,
+                "dist_pct": 0.94,
+                "bases": 1,
+                "freshness": "FRESH",
+                "gap_adjusted": false,
+                "cmp": 28129.65,
+                "symbol": "NIFTY AUTO"
+            },
+            {
+                "zone_type": "Supply Zone",
+                "pattern": "DBD",
+                "proximal": 9536.1,
+                "distal": 9722.35,
+                "dist_pct": 0.9,
+                "bases": 3,
+                "freshness": "FRESH",
+                "gap_adjusted": false,
+                "cmp": 9450.6,
+                "symbol": "NIFTY PSE"
+            }
+        ]
     },
     "Monthly": {
         "DZ": [],
